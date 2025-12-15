@@ -1,0 +1,36 @@
+{
+  "name": "eval-cc",
+  "version": "1.0.0",
+  "description": "CLI tool to run Claude Code against GitHub PRs in a Docker sandbox",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "eval-cc": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js",
+    "lint": "tsc --noEmit"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "github",
+    "pr",
+    "docker",
+    "eval"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^12.1.0",
+    "dockerode": "^4.0.2"
+  },
+  "devDependencies": {
+    "@types/dockerode": "^3.3.31",
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2"
+  }
+}
+

@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Config files with secrets
+.eval-cc.json
+
+# OS files
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+

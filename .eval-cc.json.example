@@ -1,0 +1,6 @@
+{
+  "repository": "owner/repo",
+  "githubToken": "ghp_your_github_token_here",
+  "anthropicApiKey": "sk-ant-your_anthropic_key_here"
+}
+
