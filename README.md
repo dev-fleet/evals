@@ -56,6 +56,7 @@ npm run eval -- --prompt <path-to-prompt.md> --pr <pr-number>
 | `--prompt` | `-p` | Yes | Path to the prompt file |
 | `--pr` | | Yes | PR number to checkout |
 | `--config` | `-c` | No | Path to config file (default: `.eval-cc.json`) |
+| `--rebuild` | `-r` | No | Force rebuild of Docker image |
 | `--help` | `-h` | No | Display help |
 | `--version` | `-V` | No | Display version |
 
@@ -64,6 +65,9 @@ npm run eval -- --prompt <path-to-prompt.md> --pr <pr-number>
 ```bash
 # Run with a prompt file against PR #5
 npm run eval -- --prompt prompts/review.md --pr 5
+
+# Force rebuild the Docker image (after changing Dockerfile or entrypoint)
+npm run eval -- --prompt prompts/review.md --pr 5 --rebuild
 
 # Use a custom config file
 npm run eval -- --prompt prompts/review.md --pr 5 --config ./my-config.json

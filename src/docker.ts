@@ -119,11 +119,14 @@ export async function runContainer(options: DockerRunOptions): Promise<void> {
  * Ensure the Docker image is built and run the container
  */
 export async function runEvaluation(options: DockerRunOptions): Promise<void> {
-  // Build image if it doesn't exist
-  if (!(await imageExists())) {
+  // Build image if it doesn't exist or rebuild is requested
+  if (options.rebuild) {
+    console.log("Rebuild requested.");
+    await buildImage();
+  } else if (!(await imageExists())) {
     await buildImage();
   } else {
-    console.log("Using existing Docker image.");
+    console.log("Using existing Docker image. Use --rebuild to force rebuild.");
   }
 
   // Run the container

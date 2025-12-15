@@ -21,6 +21,11 @@ program
     "Path to config file",
     ".eval-cc.json"
   )
+  .option(
+    "-r, --rebuild",
+    "Force rebuild of Docker image",
+    false
+  )
   .action(async (options: CliOptions) => {
     try {
       // Resolve paths
@@ -48,6 +53,7 @@ program
         promptContent,
         githubToken: config.githubToken,
         anthropicApiKey: config.anthropicApiKey,
+        rebuild: options.rebuild,
       });
 
       console.log("\nEvaluation completed successfully!");

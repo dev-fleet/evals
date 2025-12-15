@@ -20,6 +20,8 @@ export interface CliOptions {
   pr: number;
   /** Path to config file (default: .eval-cc.json) */
   config: string;
+  /** Force rebuild of Docker image */
+  rebuild: boolean;
 }
 
 /**
@@ -36,5 +38,7 @@ export interface DockerRunOptions {
   githubToken: string;
   /** Anthropic API key for Claude Code */
   anthropicApiKey: string;
+  /** Force rebuild of Docker image */
+  rebuild: boolean;
 }
 

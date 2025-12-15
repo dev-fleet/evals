@@ -47,9 +47,12 @@ echo "=== Running Claude Code ==="
 
 # Run Claude Code with the specified allowed tools
 # Using --print flag for non-interactive mode
-claude --allowedTools "Bash(git diff:*),Bash(git status:*),Bash(git log:*),Bash(git show:*),Bash(git remote show:*),Read,Glob,Grep,LS,Task" \
-    --print \
-    -p "$PROMPT_CONTENT"
+echo "$PROMPT_CONTENT" | claude \
+    -p \
+    --output-format json \
+    --verbose \
+    --allowedTools "Bash(git diff:*),Bash(git status:*),Bash(git log:*),Bash(git show:*),Bash(git remote show:*),Read,Glob,Grep,LS,Task" \
+    --model "claude-sonnet-4-5-20250929";
 
 echo "=== Claude Code finished ==="
 

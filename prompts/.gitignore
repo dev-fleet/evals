@@ -1,0 +1,9 @@
+# Ignore all files
+*
+
+# Except test.md
+!test.md
+
+# Keep this .gitignore
+!.gitignore
+
