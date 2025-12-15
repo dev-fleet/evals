@@ -3,14 +3,8 @@
   "version": "1.0.0",
   "description": "CLI tool to run Claude Code against GitHub PRs in a Docker sandbox",
   "type": "module",
-  "main": "dist/index.js",
-  "bin": {
-    "eval-cc": "dist/index.js"
-  },
   "scripts": {
-    "build": "tsc",
-    "dev": "tsc --watch",
-    "start": "node dist/index.js",
+    "eval": "tsx src/index.ts",
     "lint": "tsc --noEmit"
   },
   "keywords": [
@@ -30,6 +24,7 @@
   "devDependencies": {
     "@types/dockerode": "^3.3.31",
     "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
     "typescript": "^5.7.2"
   }
 }
